@@ -15,7 +15,7 @@ Bouzalmata Imad
 
 
 
-Nous souhaitons réaliser une application web permettant de noter et de discuter de sujets liés aux mangas / animés.
+Nous souhaitons réaliser une application web permettant de noter et de discuter de sujets liés aux jeux videos.
 
 
 
