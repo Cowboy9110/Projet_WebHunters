@@ -10,7 +10,7 @@ $result = $pdo->query(
      LEFT JOIN review_likes rl ON rl.id_review = r.id_review
      GROUP BY u.id_user
      ORDER BY total_likes DESC
-     LIMIT 5"
+     LIMIT 3"
 );
 $top_users = $result->fetchAll();
 
@@ -20,7 +20,7 @@ $result2 = $pdo->query(
      JOIN users u ON u.id_user = r.id_user
      JOIN games g ON g.id_game = r.id_game
      ORDER BY r.created_at DESC
-     LIMIT 6"
+     LIMIT 3"
 );
 $reviews = $result2->fetchAll();
 
@@ -29,7 +29,7 @@ $result3 = $pdo->query(
      FROM wiki_articles w
      JOIN users u ON u.id_user = w.id_user
      ORDER BY w.updated_at DESC
-     LIMIT 5"
+     LIMIT 3"
 );
 $wiki = $result3->fetchAll();
 ?>
@@ -43,7 +43,7 @@ $wiki = $result3->fetchAll();
     <div class="row g-4">
 
         <div class="col-lg-4">
-            <h2 class="h5 fw-bold mb-3">Top Account</h2>
+            <h2 class="h5 fw-bold mb-3">Top Comptes</h2>
             <?php if (count($top_users) == 0): ?>
                 <p class="text-secondary">Aucun compte pour l'instant.</p>
             <?php else: ?>

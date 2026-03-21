@@ -1,2 +1,3 @@
 CLAUDE.md
 *.md
+.claude/settings.local.json

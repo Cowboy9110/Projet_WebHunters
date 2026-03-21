@@ -15,13 +15,13 @@ if (!isset($page_title)) {
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="/assets/css/style.css">
 </head>
-<body class="bg-dark text-light">
+<body class="text-light">
 
-<nav class="navbar navbar-dark bg-black border-bottom border-secondary">
-    <div class="container">
+<nav class="navbar navbar-dark navbar-violet">
+    <div class="container-fluid px-3">
         <a class="navbar-brand fw-bold" href="/admin/index.php">
-            <span style="color: #e94560;">GAME CORNER</span> — Administration
+            GAME CORNER — Administration
         </a>
-        <a href="/index.php" class="btn btn-outline-light btn-sm">Retour au site</a>
+        <a href="/index.php" class="btn btn-light btn-sm rounded-pill px-3">Retour au site</a>
     </div>
 </nav>
