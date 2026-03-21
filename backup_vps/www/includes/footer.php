@@ -1,3 +1,4 @@
+<!-- footer du site avec le copyright -->
 <footer class="bg-black text-secondary text-center py-3 mt-4 border-top border-secondary">
     <small>&copy; <?= date('Y') ?> Game Corner</small>
 </footer>

@@ -1,4 +1,5 @@
 <?php
+// header commun a toutes les pages du site
 require_once __DIR__ . '/../config/db.php';
 
 if (!isset($page_title)) {

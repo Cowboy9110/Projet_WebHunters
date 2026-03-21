@@ -1,4 +1,5 @@
 <?php
+// page d'accueil, on affiche les top users, les dernieres reviews et le wiki
 $page_title = 'Accueil';
 require_once 'includes/header.php';
 

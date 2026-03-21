@@ -1,4 +1,5 @@
 <?php
+// header du back office admin
 require_once __DIR__ . '/../../config/db.php';
 
 if (!isset($page_title)) {

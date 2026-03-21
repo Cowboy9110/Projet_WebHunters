@@ -1,4 +1,5 @@
 <?php
+// tableau de bord admin avec les stats du site
 $page_title = 'Tableau de bord';
 require_once 'includes/header.php';
 
