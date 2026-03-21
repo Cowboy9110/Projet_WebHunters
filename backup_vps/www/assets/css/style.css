@@ -1,0 +1,13 @@
+/* Style */
+
+.gc-card {
+    background-color: #1a1a2e;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+.gc-card:hover {
+    border-color: #e94560;
+    transform: translateY(-4px);
+    transition: 0.2s;
+}
